@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Hollow — The Sunken Maze</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: #070b14;
+    background-image: radial-gradient(1100px 640px at 50% 30%, #12203a 0%, #070b14 68%);
+    color: #d7e3f4;
+    font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 10px 22px;
+    box-sizing: border-box;
+  }
+  h1 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.34em;
+    text-transform: uppercase;
+    color: #8fb4dd;
+  }
+  #stage {
+    position: relative;
+    line-height: 0;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(120, 170, 230, 0.22),
+      0 0 90px rgba(46, 110, 190, 0.18);
+  }
+  canvas {
+    border-radius: 14px;
+    max-width: 96vw;
+    height: auto;
+    cursor: pointer;
+    background: #0a1220;
+  }
+  p.hint {
+    margin: 0;
+    font-size: 13px;
+    color: #7e93b3;
+    text-align: center;
+    line-height: 1.5;
+  }
+  p.hint b { color: #c9dcf5; font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>Lumen Hollow</h1>
+<div id="stage">
+  <canvas id="game" width="1180" height="720"></canvas>
+</div>
+<p class="hint">
+  <b>WASD / Arrow keys</b> to walk &nbsp;·&nbsp; <b>Click a tile</b> to pathfind there &nbsp;·&nbsp;
+  <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart level &nbsp;·&nbsp; <b>M</b> mute
+</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
